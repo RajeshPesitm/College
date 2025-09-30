@@ -90,6 +90,14 @@ gh repo create LearningFrontEnd --public --source=. --remote=origin --confirm
 git push origin main
 ```
 
+UseFul
+```bash
+# if you dont want to commit and ignore everything (Tracked, Untracked)
+git reset --hard HEAD
+git clean -fdx
+
+```
+
 # Experiment 2: Creating and Managing Branches
 Create a new branch named "feature-branch." Switch to the "master" branch. Merge the
 "feature-branch" into "master.
